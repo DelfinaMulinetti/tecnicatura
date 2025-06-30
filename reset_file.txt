@@ -1,1 +1,2 @@
 Línea 1: Inicio del archivo
+Línea 2: Segunda línea del archivo
